@@ -9,6 +9,8 @@ function Home() {
 		<li>
 			<p>{item.name}</p>
 			<p>{item.price}</p>
+			<button>Add Item to Cart</button>
+			<img src={item.img} alt="" />
 		</li>
 	));
 	return (
