@@ -1,16 +1,21 @@
 import { Link } from "react-router-dom";
+import { useAtom } from "jotai";
+import { items } from "./../store/store.jsx";
 
 function Home() {
+	const [itemsArr, setItemsArr] = useAtom(items);
+	console.log(itemsArr[0].name);
+	const itemMap = itemsArr.map((item) => (
+		<li>
+			<p>{item.name}</p>
+			<p>{item.price}</p>
+		</li>
+	));
 	return (
 		<div className="">
-			<h5>
-				Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos architecto
-				vitae eveniet ipsa nesciunt ab numquam aperiam modi reiciendis, quidem
-				molestias autem quaerat maiores dolorem voluptatem impedit ipsam
-				laboriosam rerum quisquam assumenda soluta ullam.
-			</h5>
 			<Link to="./cart">Cart</Link>
 			<Link to="/">Home</Link>
+			<ul>{itemMap}</ul>
 		</div>
 	);
 }
