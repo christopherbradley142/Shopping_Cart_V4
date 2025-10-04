@@ -9,7 +9,8 @@ function Home() {
 				molestias autem quaerat maiores dolorem voluptatem impedit ipsam
 				laboriosam rerum quisquam assumenda soluta ullam.
 			</h5>
-			<Link to="./about">About</Link>
+			<Link to="./cart">Cart</Link>
+			<Link to="/">Home</Link>
 		</div>
 	);
 }
