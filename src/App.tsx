@@ -1,15 +1,17 @@
-import { BrowserRouter } from "react-router-dom";
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import About from "./pages/About";
 
 function App() {
 	return (
 		<div className="">
-			<BrowserRouter>
-				<Router>
-					<Route></Route>
-				</Router>
-			</BrowserRouter>
+			<Router>
+				<Routes>
+					<Route path="/" element={<Home />}></Route>
+					<Route path="about" element={<About />}></Route>
+				</Routes>
+			</Router>
 		</div>
 	);
 }
