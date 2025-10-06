@@ -15,18 +15,21 @@ function Cart() {
 	// Number of items in basket
 	const unprocessedItemVal = items.length;
 
+	const Remove = (currVal) => {
+		/* Remove Function ^for Current Value from Array -> 
+		by filtering
+		*/
+	};
+
 	// Map-Render Shop-Items
-	//
 	const mappingItems = items.map((value) => (
 		<li>
 			<p>{value.name}</p>
 			<p>{value.price}</p>
 			<img src={value.img} alt="" />
-			<button>Add</button>
-			<button>Remove</button>
+			<button onClick={() => Remove(value)}>Remove from Cart</button>
 		</li>
 	));
-	console.log(items);
 	// Return
 	return (
 		<div className="">
