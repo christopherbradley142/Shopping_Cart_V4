@@ -1,25 +1,43 @@
+// Cart.jsx
+// Imports
 import { Link } from "react-router-dom";
 import { useAtom } from "jotai";
-import { countAtom } from "./../store/store.jsx";
+// Cartsum-Jotai
 import { cartSum } from "./../store/store.jsx";
+// Itemsum-Jotai
 import { itemSum } from "./../store/store.jsx";
 
 function Cart() {
-	const [count, setCount] = useAtom(countAtom);
+	// State for Sum
 	const [sum, setSum] = useAtom(cartSum);
+	// State for Items
 	const [items, setItems] = useAtom(itemSum);
+	// Number of items in basket
 	const unprocessedItemVal = items.length;
-	const processedItemVal = unprocessedItemVal - 1;
 
+	// Map-Render Shop-Items
+	//
+	const mappingItems = items.map((value) => (
+		<li>
+			<p>{value.name}</p>
+			<p>{value.price}</p>
+			<img src={value.img} alt="" />
+			<button>Add</button>
+			<button>Remove</button>
+		</li>
+	));
 	console.log(items);
+	// Return
 	return (
 		<div className="">
 			<Link to="/">Home</Link>
 			<h3>Your Cart Summary:</h3>
+			<p>The amount of items is: {unprocessedItemVal}</p>
 			<p>The sum is: {sum}</p>
-			<p>The amount of items is: {processedItemVal}</p>
+			<ul>{mappingItems}</ul>
 		</div>
 	);
 }
 
+// Export
 export default Cart;

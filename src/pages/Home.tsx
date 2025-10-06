@@ -23,10 +23,9 @@ function Home() {
 	const itemMap = itemsArr.map((item) => (
 		<li>
 			<p>{item.name}</p>
-			<p>{summingCart}</p>
 			<p>{item.price}</p>
 			<button onClick={() => HandleClick(item)}>Add Item to Cart</button>
-			<img src={item.im} alt="" />
+			<img src={item.img} alt="" />
 		</li>
 	));
 	return (

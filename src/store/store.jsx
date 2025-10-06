@@ -21,4 +21,4 @@ export const items = atom([
 // Money Sum
 export const cartSum = atom(0);
 // Item Sum
-export const itemSum = atom([null]);
+export const itemSum = atom([]);
