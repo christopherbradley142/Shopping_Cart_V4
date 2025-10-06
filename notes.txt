@@ -1,0 +1,5 @@
+to-do
+
+1. navbar on every page same
+2. remove with more than one of any kind removes all of them -> I guess keys is the answer... Need to look it up tomorrow. 
+-> How to handle removals, with more than one, of any kind...

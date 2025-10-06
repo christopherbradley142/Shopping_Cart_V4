@@ -23,7 +23,7 @@ function Home() {
 	const itemMap = itemsArr.map((item) => (
 		<li>
 			<p>{item.name}</p>
-			<p>{item.price}</p>
+			<p>{item.price},00 €</p>
 			<button onClick={() => HandleClick(item)}>Add Item to Cart</button>
 			<img src={item.img} alt="" />
 		</li>

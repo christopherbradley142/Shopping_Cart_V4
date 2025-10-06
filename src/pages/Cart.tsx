@@ -16,7 +16,7 @@ function Cart() {
 	const unprocessedItemVal = items.length;
 
 	const Remove = (currVal) => {
-		/* Remove Function ^for Current Value from Array -> 
+		/*  Remove Function ^for Current Value from Array -> 
 		by filtering
 		*/
 		setItems(items.filter((a) => a.name !== currVal.name));
@@ -26,19 +26,25 @@ function Cart() {
 	const mappingItems = items.map((value) => (
 		<li>
 			<p>{value.name}</p>
-			<p>{value.price}</p>
+			<p>{value.price},00 €</p>
 			<img src={value.img} alt="" />
-			<button onClick={() => Remove(value)}>Remove from Cart</button>
+			<button onClick={() => Remove(value)}>Remove From Cart</button>
 		</li>
 	));
 	// Return
 	return (
 		<div className="">
 			<Link to="/">Home</Link>
-			<h3>Your Cart Summary:</h3>
-			<p>The amount of items is: {unprocessedItemVal}</p>
-			<p>The sum is: {sum}</p>
-			<ul>{mappingItems}</ul>
+			<div className="elementsCart">
+				<div className="items">
+					<ul className="item">{mappingItems}</ul>
+				</div>
+				<div className="cart">
+					<h3>Your Cart-Summary:</h3>
+					<p>The amount of items is: {unprocessedItemVal}</p>
+					<p>The sum is: {sum},00 €</p>
+				</div>
+			</div>
 		</div>
 	);
 }
