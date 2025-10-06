@@ -19,6 +19,7 @@ function Cart() {
 		/* Remove Function ^for Current Value from Array -> 
 		by filtering
 		*/
+		setItems(items.filter((a) => a.name !== currVal.name));
 	};
 
 	// Map-Render Shop-Items
