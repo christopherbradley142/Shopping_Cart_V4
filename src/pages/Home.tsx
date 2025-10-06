@@ -11,6 +11,7 @@ function Home() {
 	// Click-Handler -> w. Props-Value -> sent from the add-button
 	const HandleClick = (value) => {
 		console.log(value.price);
+		setSummingCart(summingCart + value.price);
 	};
 
 	// Map-Render Shop-Items
