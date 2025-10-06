@@ -1,16 +1,26 @@
 import { Link } from "react-router-dom";
 import { useAtom } from "jotai";
 import { items } from "./../store/store.jsx";
+import { cartSum } from "./../store/store.jsx";
 
 function Home() {
+	// Items-Array
 	const [itemsArr, setItemsArr] = useAtom(items);
-	console.log(itemsArr[0].name);
+	// Cart-Sum
+	const [summingCart, setSummingCart] = useAtom(cartSum);
+	// Click-Handler -> w. Props-Value -> sent from the add-button
+	const HandleClick = (value) => {
+		console.log(value.price);
+	};
+
+	// Map-Render Shop-Items
 	const itemMap = itemsArr.map((item) => (
 		<li>
 			<p>{item.name}</p>
+			<p>{summingCart}</p>
 			<p>{item.price}</p>
-			<button>Add Item to Cart</button>
-			<img src={item.img} alt="" />
+			<button onClick={() => HandleClick(item)}>Add Item to Cart</button>
+			<img src={item.im} alt="" />
 		</li>
 	));
 	return (
