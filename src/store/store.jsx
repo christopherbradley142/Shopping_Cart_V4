@@ -17,3 +17,5 @@ export const items = atom([
 		img: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpurepng.com%2Fpublic%2Fuploads%2Flarge%2Fpurepng.com-men-t-shirtclothingmen-t-shirtfashion-dress-shirt-cloth-tshirt-631522326839zoswy.png&f=1&nofb=1&ipt=66c8db7377808097cf5b3af8868d66cdc2457b7d582d55126f8d327badfc0480",
 	},
 ]);
+
+export const cartSum = atom(0);
