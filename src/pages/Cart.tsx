@@ -11,11 +11,11 @@ function Cart() {
 	const unprocessedItemVal = items.length;
 	const processedItemVal = unprocessedItemVal - 1;
 
-	console.log(processedItemVal);
+	console.log(items);
 	return (
 		<div className="">
-			<h2>Lorem ipsum dolor sit amet.</h2>
 			<Link to="/">Home</Link>
+			<h3>Your Cart Summary:</h3>
 			<p>The sum is: {sum}</p>
 			<p>The amount of items is: {processedItemVal}</p>
 		</div>
