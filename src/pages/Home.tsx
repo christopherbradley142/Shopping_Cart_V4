@@ -1,5 +1,7 @@
+// Home
 import { Link } from "react-router-dom";
 import { useAtom } from "jotai";
+// Jotai
 import { items } from "./../store/store.jsx";
 import { cartSum } from "./../store/store.jsx";
 import { itemSum } from "./../store/store.jsx";

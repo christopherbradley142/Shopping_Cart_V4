@@ -1,5 +1,9 @@
-to-do
+To-do_Shopping-Cart-App 
 
 1. navbar on every page same
 2. remove with more than one of any kind removes all of them -> I guess keys is the answer... Need to look it up tomorrow. 
 -> How to handle removals, with more than one, of any kind...
+3. When I remove Items from cart, the sum -> stays the same
+4. Make CSS into SCSS  
+5. Make color-variables in SCSS
+6. 

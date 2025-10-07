@@ -1,5 +1,4 @@
-// Cart.jsx
-// Imports
+// Cart
 import { Link } from "react-router-dom";
 import { useAtom } from "jotai";
 // Cartsum-Jotai
@@ -14,12 +13,12 @@ function Cart() {
 	const [items, setItems] = useAtom(itemSum);
 	// Number of items in basket
 	const unprocessedItemVal = items.length;
-
-	const Remove = (currVal) => {
-		/*  Remove Function ^for Current Value from Array -> 
+	/*  Remove Function ^for Current Value from Array -> 
 		by filtering
 		*/
+	const Remove = (currVal) => {
 		setItems(items.filter((a) => a.name !== currVal.name));
+		setSum(sum - (currVal.price*));
 	};
 
 	// Map-Render Shop-Items
