@@ -18,6 +18,7 @@ function Cart() {
 		*/
 	const Remove = (currVal) => {
 		setItems(items.filter((a) => a.name !== currVal.name));
+		currVal.inCart = false;
 	};
 
 	// Map-Render Shop-Items

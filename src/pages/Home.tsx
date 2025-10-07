@@ -22,7 +22,7 @@ function Home() {
 		console.log(value);
 		setSummingCart(summingCart + value.price);
 		setSummingItems([...summingItems, value]);
-		setAddRm(true);
+		value.inCart = true;
 	};
 
 	// Function for Displaying Button on ternary ->
@@ -33,7 +33,7 @@ function Home() {
 			<p>{item.name}</p>
 			<p>{item.price},00 €</p>
 			<button onClick={() => HandleClick(item)}>
-				{addRm ? "Remove from Cart" : "Add to Cart"}
+				{item.inCart ? "Remove from Cart" : "Add to Cart"}
 			</button>
 			<img src={item.img} alt="" />
 		</li>
