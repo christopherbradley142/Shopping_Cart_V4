@@ -30,9 +30,17 @@ function Cart() {
 		</li>
 	));
 
+	// Cart-Component
 	function Cart() {
 		if (items == 0) {
-			return <h1>The Cart is empty!</h1>;
+			return (
+				<div className="">
+					<h1>Your Cart is empty!</h1>
+					<Link className="shopNowButton" to="/">
+						Shop Now
+					</Link>
+				</div>
+			);
 		} else {
 			return (
 				<div className="elementsCart">
@@ -48,9 +56,8 @@ function Cart() {
 			);
 		}
 	}
-	// Ternary -> If no item-in-cart -> display: "No item in cart!"
 
-	// Return
+	// Return -> w. Cart Component
 	return (
 		<div className="">
 			<Link to="/">Home</Link>
