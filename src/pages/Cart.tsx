@@ -35,7 +35,7 @@ function Cart() {
 	function Cart() {
 		if (items == 0) {
 			return (
-				<div className="Empty">
+				<div className="empty">
 					<h1>Your Cart is empty!</h1>
 					<Link className="shopNowButton" to="/">
 						Shop Now

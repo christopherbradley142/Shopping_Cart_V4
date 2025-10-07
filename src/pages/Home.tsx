@@ -56,7 +56,7 @@ function Home() {
 					</Link>
 				</div>
 			</nav>
-			<ul>{itemMap}</ul>
+			<ul className="mappedItems">{itemMap}</ul>
 		</div>
 	);
 }

@@ -83,11 +83,10 @@ h6 {
 body {
 	margin: 0 auto;
 	max-width: 960px;
-	font-family: "Zalando Sans", sans-serif;
+	font-family: "Inter", sans-serif;
 	font-optical-sizing: auto;
 	font-weight: <weight>;
 	font-style: normal;
-	font-variation-settings: "wdth" 100;
 }
 
 img {
@@ -152,8 +151,13 @@ nav {
 	color: black;
 }
 
-.Empty {
+.empty {
+	margin-top: 120px;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
+}
+
+ul {
+	list-style: none;
 }
