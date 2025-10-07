@@ -80,6 +80,11 @@ h6 {
 --blue-ncs: #118ab2ff;
 --midnight-green: #073b4cff;
 */
+body {
+	margin: 0 auto;
+	max-width: 960px;
+}
+
 img {
 	width: 100px;
 	height: auto;
@@ -122,4 +127,28 @@ img {
 	cursor: pointer;
 	border: 1px solid white;
 	padding: 1em;
+}
+
+nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.navItems {
+	display: flex;
+	flex-direction: row;
+	padding: 18px;
+}
+
+.right {
+	padding-left: 40px;
+	text-decoration: none;
+
+	color: black;
+}
+
+.Empty {
+	display: flex;
+	flex-direction: column;
 }

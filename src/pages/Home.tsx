@@ -46,9 +46,15 @@ function Home() {
 	return (
 		<div className="wrapper">
 			<nav>
-				<h1>Shopping App</h1>
-				<Link to="./cart">Cart</Link>
-				<Link to="/">Home</Link>
+				<h1 className="left">Shopping App</h1>
+				<div className="navItems">
+					<Link className="right" to="/">
+						Home
+					</Link>
+					<Link className="right" to="./cart">
+						Cart
+					</Link>
+				</div>
 			</nav>
 			<ul>{itemMap}</ul>
 		</div>

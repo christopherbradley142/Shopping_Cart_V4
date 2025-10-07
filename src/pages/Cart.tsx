@@ -35,7 +35,7 @@ function Cart() {
 	function Cart() {
 		if (items == 0) {
 			return (
-				<div className="">
+				<div className="Empty">
 					<h1>Your Cart is empty!</h1>
 					<Link className="shopNowButton" to="/">
 						Shop Now
@@ -62,9 +62,15 @@ function Cart() {
 	return (
 		<div className="">
 			<nav>
-				<h1>Shopping App</h1>
-				<Link to="./cart">Cart</Link>
-				<Link to="/">Home</Link>
+				<h1 className="left">Shopping App</h1>
+				<div className="navItems">
+					<Link className="right" to="/">
+						Home
+					</Link>
+					<Link className="right" to="./cart">
+						Cart
+					</Link>
+				</div>
 			</nav>
 			<Cart />
 		</div>
