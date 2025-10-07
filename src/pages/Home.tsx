@@ -25,6 +25,8 @@ function Home() {
 			value.inCart = true;
 		} else if (value.inCart == true) {
 			setSummingCart(summingCart - value.price);
+			setSummingItems(summingItems.filter((b) => b.name !== value.name));
+			value.inCart = false;
 		}
 	};
 
