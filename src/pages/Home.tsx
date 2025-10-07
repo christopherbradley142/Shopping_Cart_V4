@@ -44,9 +44,12 @@ function Home() {
 		</li>
 	));
 	return (
-		<div className="">
-			<Link to="./cart">Cart</Link>
-			<Link to="/">Home</Link>
+		<div className="wrapper">
+			<nav>
+				<h1>Shopping App</h1>
+				<Link to="./cart">Cart</Link>
+				<Link to="/">Home</Link>
+			</nav>
 			<ul>{itemMap}</ul>
 		</div>
 	);

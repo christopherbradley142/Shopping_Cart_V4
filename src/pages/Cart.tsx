@@ -61,7 +61,11 @@ function Cart() {
 	// Return -> w. Cart Component
 	return (
 		<div className="">
-			<Link to="/">Home</Link>
+			<nav>
+				<h1>Shopping App</h1>
+				<Link to="./cart">Cart</Link>
+				<Link to="/">Home</Link>
+			</nav>
 			<Cart />
 		</div>
 	);
