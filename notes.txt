@@ -8,4 +8,6 @@ To-do_Shopping-Cart-App
 5. Make color-variables in SCSS
 6. Message -> "Your cart is empty" -> when no items are in the cart
 7. One is only able to add one, of each kind, to the cart
-8. Use a ternary, in order to, 
+-> In order to do that, I need another ternary. So that the 
+8. Use a ternary, in order to, change the button, on the "add-to-cart" button -> to "remove-from-cart"
+9. Next ternary in home page for adding items. -> Set value to true on buttonClick

@@ -1,6 +1,8 @@
 // Home
 import { Link } from "react-router-dom";
 import { useAtom } from "jotai";
+import { useState } from "react";
+
 // Jotai
 import { items } from "./../store/store.jsx";
 import { cartSum } from "./../store/store.jsx";
@@ -13,20 +15,26 @@ function Home() {
 	const [summingCart, setSummingCart] = useAtom(cartSum);
 	// Item-Sum
 	const [summingItems, setSummingItems] = useAtom(itemSum);
+	const [addRm, setAddRm] = useState(false);
 
 	// Click-Handler -> w. Props-Value -> sent from the add-button
 	const HandleClick = (value) => {
 		console.log(value);
 		setSummingCart(summingCart + value.price);
 		setSummingItems([...summingItems, value]);
+		setAddRm(true);
 	};
+
+	// Function for Displaying Button on ternary ->
 
 	// Map-Render Shop-Items
 	const itemMap = itemsArr.map((item) => (
 		<li>
 			<p>{item.name}</p>
 			<p>{item.price},00 €</p>
-			<button onClick={() => HandleClick(item)}>Add Item to Cart</button>
+			<button onClick={() => HandleClick(item)}>
+				{addRm ? "Remove from Cart" : "Add to Cart"}
+			</button>
 			<img src={item.img} alt="" />
 		</li>
 	));

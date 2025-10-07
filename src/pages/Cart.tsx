@@ -48,9 +48,9 @@ function Cart() {
 						<ul className="item">{mappingItems}</ul>
 					</div>
 					<div className="cart">
-						<h3>Your Cart-Summary:</h3>
-						<p>The amount of items is: {unprocessedItemVal}</p>
-						<p>The sum is: {sum},00 €</p>
+						<h3>Your Cart Summary</h3>
+						<p>Total Item: {unprocessedItemVal}</p>
+						<p>Total Amount: {sum},00 €</p>
 					</div>
 				</div>
 			);

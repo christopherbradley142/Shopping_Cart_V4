@@ -102,6 +102,10 @@ img {
 	margin: 1em;
 }
 
+.item li img {
+	border-radius: 7px;
+}
+
 .item button {
 	border: 1px solid white;
 	border-radius: 8px;
