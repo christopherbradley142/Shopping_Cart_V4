@@ -30,6 +30,8 @@ function Cart() {
 			<button onClick={() => Remove(value)}>Remove From Cart</button>
 		</li>
 	));
+	// Ternary -> If no item-in-cart -> display: "No item in cart!"
+	
 	// Return
 	return (
 		<div className="">
