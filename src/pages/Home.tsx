@@ -19,10 +19,13 @@ function Home() {
 
 	// Click-Handler -> w. Props-Value -> sent from the add-button
 	const HandleClick = (value) => {
-		console.log(value);
-		setSummingCart(summingCart + value.price);
-		setSummingItems([...summingItems, value]);
-		value.inCart = true;
+		if (value.inCart == false) {
+			setSummingCart(summingCart + value.price);
+			setSummingItems([...summingItems, value]);
+			value.inCart = true;
+		} else if (value.inCart == true) {
+			setSummingCart(summingCart - value.price);
+		}
 	};
 
 	// Function for Displaying Button on ternary ->
