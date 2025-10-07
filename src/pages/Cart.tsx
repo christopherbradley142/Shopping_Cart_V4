@@ -18,7 +18,6 @@ function Cart() {
 		*/
 	const Remove = (currVal) => {
 		setItems(items.filter((a) => a.name !== currVal.name));
-		setSum(sum - (currVal.price*));
 	};
 
 	// Map-Render Shop-Items
@@ -30,8 +29,12 @@ function Cart() {
 			<button onClick={() => Remove(value)}>Remove From Cart</button>
 		</li>
 	));
+
 	// Ternary -> If no item-in-cart -> display: "No item in cart!"
-	
+	if (items == 0) {
+		console.log("The items are emptty");
+	}
+
 	// Return
 	return (
 		<div className="">
