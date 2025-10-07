@@ -30,25 +30,31 @@ function Cart() {
 		</li>
 	));
 
-	// Ternary -> If no item-in-cart -> display: "No item in cart!"
-	if (items == 0) {
-		console.log("The items are emptty");
+	function Cart() {
+		if (items == 0) {
+			return <h1>The Cart is empty!</h1>;
+		} else {
+			return (
+				<div className="elementsCart">
+					<div className="items">
+						<ul className="item">{mappingItems}</ul>
+					</div>
+					<div className="cart">
+						<h3>Your Cart-Summary:</h3>
+						<p>The amount of items is: {unprocessedItemVal}</p>
+						<p>The sum is: {sum},00 €</p>
+					</div>
+				</div>
+			);
+		}
 	}
+	// Ternary -> If no item-in-cart -> display: "No item in cart!"
 
 	// Return
 	return (
 		<div className="">
 			<Link to="/">Home</Link>
-			<div className="elementsCart">
-				<div className="items">
-					<ul className="item">{mappingItems}</ul>
-				</div>
-				<div className="cart">
-					<h3>Your Cart-Summary:</h3>
-					<p>The amount of items is: {unprocessedItemVal}</p>
-					<p>The sum is: {sum},00 €</p>
-				</div>
-			</div>
+			<Cart />
 		</div>
 	);
 }
