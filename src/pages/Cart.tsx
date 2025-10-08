@@ -25,7 +25,7 @@ function Cart() {
 	// Map-Render Shop-Items
 	const mappingItems = items.map((value) => (
 		<li>
-			<p>{value.name}</p>
+			<p className="itemTitle">{value.name}</p>
 			<p>{value.price},00 €</p>
 			<img src={value.img} alt="" />
 			<button onClick={() => Remove(value)}>Remove From Cart</button>

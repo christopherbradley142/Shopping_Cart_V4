@@ -37,7 +37,7 @@ function Home() {
 		<li>
 			<img src={item.img} alt="" />
 
-			<p>{item.name}</p>
+			<p className="itemTitle">{item.name}</p>
 			<p>{item.price},00 €</p>
 			<button onClick={() => HandleClick(item)}>
 				{item.inCart ? "Remove from Cart" : "Add to Cart"}
