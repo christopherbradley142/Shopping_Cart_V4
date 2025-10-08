@@ -171,6 +171,7 @@ ul {
 	display: grid;
 	grid-template-columns: 1fr 1fr 1fr 1fr;
 	justify-items: center;
+	gap: 1em;
 }
 ul.mappedItems li {
 	border: 1px solid black;
