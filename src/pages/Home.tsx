@@ -35,12 +35,13 @@ function Home() {
 	// Map-Render Shop-Items
 	const itemMap = itemsArr.map((item) => (
 		<li>
+			<img src={item.img} alt="" />
+
 			<p>{item.name}</p>
 			<p>{item.price},00 €</p>
 			<button onClick={() => HandleClick(item)}>
 				{item.inCart ? "Remove from Cart" : "Add to Cart"}
 			</button>
-			<img src={item.img} alt="" />
 		</li>
 	));
 	return (

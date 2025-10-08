@@ -11,3 +11,7 @@ To-do_Shopping-Cart-App
 -> In order to do that, I need another ternary. So that the 
 8. Use a ternary, in order to, change the button, on the "add-to-cart" button -> to "remove-from-cart"
 9. Next ternary in home page for adding items. -> Set value to true on buttonClick
+10. Breakpoint mobile adden
+11. Put nav element to the right    
+12. button changes width - on buttonClick
+13. 
