@@ -35,7 +35,7 @@ function Home() {
 	// Map-Render Shop-Items
 	const itemMap = itemsArr.map((item) => (
 		<li>
-			<img src={item.img} alt="" />
+			<img src={item.img} alt={item.alt} title={item.title} />
 
 			<p className="itemTitle">{item.name}</p>
 			<p>{item.price},00 €</p>
