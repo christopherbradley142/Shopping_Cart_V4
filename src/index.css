@@ -121,6 +121,7 @@ button {
 	background-color: #073b4cff;
 	color: white;
 	cursor: pointer;
+	padding: 12px;
 }
 
 .shopNowButton {
