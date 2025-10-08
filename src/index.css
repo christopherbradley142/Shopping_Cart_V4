@@ -148,6 +148,8 @@ nav {
 .left {
 	text-decoration: none;
 	color: black;
+	font-size: 26px;
+	text-transform: uppercase;
 }
 
 .right {
