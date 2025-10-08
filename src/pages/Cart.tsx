@@ -19,6 +19,7 @@ function Cart() {
 	const Remove = (currVal) => {
 		setItems(items.filter((a) => a.name !== currVal.name));
 		currVal.inCart = false;
+		setSum((prevSum) => prevSum - currVal.price);
 	};
 
 	// Map-Render Shop-Items

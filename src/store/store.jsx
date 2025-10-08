@@ -1,9 +1,6 @@
 // Importing Jotai
 import { atom } from "jotai";
 
-// Test Atom
-export const countAtom = atom(10);
-
 // Array of Objects -> Containing Shop-Items
 export const items = atom([
 	{
@@ -87,5 +84,6 @@ export const items = atom([
 
 // Money Sum
 export const cartSum = atom(0);
+
 // Item Sum
 export const itemSum = atom([]);
