@@ -47,7 +47,9 @@ function Home() {
 	return (
 		<div className="wrapper">
 			<nav>
-				<h1 className="left">Shopping App</h1>
+				<Link className="left" to="/">
+					Shopping App
+				</Link>{" "}
 				<div className="navItems">
 					<Link className="right" to="/">
 						Home

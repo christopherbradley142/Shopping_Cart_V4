@@ -145,6 +145,11 @@ nav {
 	padding: 18px;
 }
 
+.left {
+	text-decoration: none;
+	color: black;
+}
+
 .right {
 	padding-left: 40px;
 	text-decoration: none;
