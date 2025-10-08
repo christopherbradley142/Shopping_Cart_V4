@@ -110,7 +110,9 @@ img {
 	border-radius: 9px;
 	margin: 1em;
 }
-
+.item li p {
+	padding: 4px;
+}
 .item li img {
 	border-radius: 7px;
 }
