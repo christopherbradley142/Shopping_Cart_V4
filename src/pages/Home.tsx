@@ -10,11 +10,13 @@ import { itemSum } from "./../store/store.jsx";
 
 function Home() {
 	// Items-Array
+	// @ts-ignore: Value is never read
 	const [itemsArr, setItemsArr] = useAtom(items);
 	// Cart-Sum
 	const [summingCart, setSummingCart] = useAtom(cartSum);
 	// Item-Sum
 	const [summingItems, setSummingItems] = useAtom(itemSum);
+	// @ts-ignore: Value is never read
 	const [addRm, setAddRm] = useState(false);
 
 	// Click-Handler -> w. Props-Value -> sent from the add-button
