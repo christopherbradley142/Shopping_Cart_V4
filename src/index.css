@@ -2,26 +2,26 @@
 *,
 *::before,
 *::after {
-	box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 /* 2. Remove default margin */
 * {
-	margin: 0;
+  margin: 0;
 }
 
 /* 3. Enable keyword animations */
 @media (prefers-reduced-motion: no-preference) {
-	html {
-		interpolate-size: allow-keywords;
-	}
+  html {
+    interpolate-size: allow-keywords;
+  }
 }
 
 body {
-	/* 4. Add accessible line-height */
-	line-height: 1.5;
-	/* 5. Improve text rendering */
-	-webkit-font-smoothing: antialiased;
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
 }
 
 /* 6. Improve media defaults */
@@ -30,8 +30,8 @@ picture,
 video,
 canvas,
 svg {
-	display: block;
-	max-width: 100%;
+  display: block;
+  max-width: 100%;
 }
 
 /* 7. Inherit fonts for form controls */
@@ -39,7 +39,7 @@ input,
 button,
 textarea,
 select {
-	font: inherit;
+  font: inherit;
 }
 
 /* 8. Avoid text overflows */
@@ -50,12 +50,12 @@ h3,
 h4,
 h5,
 h6 {
-	overflow-wrap: break-word;
+  overflow-wrap: break-word;
 }
 
 /* 9. Improve line wrapping */
 p {
-	text-wrap: pretty;
+  text-wrap: pretty;
 }
 h1,
 h2,
@@ -63,7 +63,7 @@ h3,
 h4,
 h5,
 h6 {
-	text-wrap: balance;
+  text-wrap: balance;
 }
 
 /*
@@ -71,7 +71,7 @@ h6 {
 */
 #root,
 #__next {
-	isolation: isolate;
+  isolation: isolate;
 }
 /*
 --bright-pink-crayola: #ef476fff;
@@ -81,112 +81,134 @@ h6 {
 --midnight-green: #073b4cff;
 */
 body {
-	margin: 0 auto;
+  margin: 0 auto;
 
-	max-width: 960px;
-	font-family: "Inter", sans-serif;
-	font-optical-sizing: auto;
-	font-weight: <weight>;
-	font-style: normal;
+  max-width: 960px;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
 }
 
 img {
-	width: 100px;
-	height: 150px;
-	object-fit: cover;
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
 }
 
 .elementsCart {
-	display: flex;
-	justify-content: space-around;
-	flex-direction: row;
+  display: flex;
+  justify-content: space-around;
+  flex-direction: row;
 }
 
 .item li {
-	display: flex;
-	flex-direction: row;
-	justify-content: space-between;
-	background-color: #ef476fff;
-	padding: 1.1em;
-	color: white;
-	border-radius: 9px;
-	margin: 1em;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #ef476fff;
+  padding: 1.1em;
+  color: white;
+  border-radius: 9px;
+  margin: 1em;
 }
 .item li p {
-	padding: 4px;
+  padding: 4px;
 }
 .item li img {
-	border-radius: 7px;
+  border-radius: 7px;
 }
 
 button {
-	border: 1px solid white;
-	border-radius: 8px;
-	background-color: #073b4cff;
-	color: white;
-	cursor: pointer;
-	padding: 1em;
-	margin: 1em;
+  border: 1px solid white;
+  border-radius: 8px;
+  background-color: #073b4cff;
+  color: white;
+  cursor: pointer;
+  padding: 1em;
+  margin: 1em;
 }
 
 .shopNowButton {
-	text-decoration: none;
-	background-color: #073b4cff;
-	color: white;
-	border-radius: 8px;
-	cursor: pointer;
-	border: 1px solid white;
-	padding: 1em;
+  text-decoration: none;
+  background-color: #073b4cff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid white;
+  padding: 1em;
 }
 
 nav {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .navItems {
-	display: flex;
-	flex-direction: row;
-	padding: 18px;
+  display: flex;
+  flex-direction: row;
+  padding: 18px;
 }
 
 .left {
-	text-decoration: none;
-	color: black;
-	font-size: 26px;
-	text-transform: uppercase;
+  text-decoration: none;
+  color: black;
+  font-size: 26px;
+  text-transform: uppercase;
 }
 
 .right {
-	padding-left: 40px;
-	text-decoration: none;
-	color: black;
+  padding-left: 40px;
+  text-decoration: none;
+  color: black;
 }
 
 .empty {
-	margin-top: 130px;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
+  margin-top: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 ul {
-	list-style: none;
+  list-style: none;
 }
 
 .mappedItems {
-	display: grid;
-	grid-template-columns: 1fr 1fr 1fr 1fr;
-	justify-items: center;
-	gap: 1em;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  justify-items: center;
+  gap: 1em;
 }
 ul.mappedItems li {
-	border: 1px solid black;
-	border-radius: 9px;
-	padding: 34px;
+  border: 1px solid black;
+  border-radius: 9px;
+  padding: 34px;
 }
 
 .itemTitle {
-	font-size: 18px;
+  font-size: 18px;
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .mappedItems {
+    grid-template-columns: 1fr;
+  }
+
+  .left {
+    margin-left: 19px;
+  }
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .mappedItems {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .left {
+    margin-left: 19px;
+  }
 }
